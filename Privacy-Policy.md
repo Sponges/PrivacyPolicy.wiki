@@ -40,6 +40,11 @@ Please read this privacy notice carefully as it will help you understand what we
 
 ****13. HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?****
 
+
+***
+
+
+
 ### 1. WHAT INFORMATION DO WE COLLECT?
 
 Personal information you disclose to us
