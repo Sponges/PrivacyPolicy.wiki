@@ -89,7 +89,7 @@ We will use the information we receive only for the purposes that are described 
 
 ### 5. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?     
 
-We do not transfer, store, and process your information in countries other than the United State Of America. All data is save with Amazon Web Services.
+We do not transfer, store, and process your information in countries other than the United State Of America.
 
 ### 6. HOW LONG DO WE KEEP YOUR INFORMATION?
 
