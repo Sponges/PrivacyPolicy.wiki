@@ -6,7 +6,7 @@
 
 Thank you for choosing to be part of our community at Sponges Technologies LLC ("Company", "we", "us", "our"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at contact@sponges.app.
 
-When you and more generally, use any of our services (the "Services", which include the website and app ), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
+When you and more generally, use any of our services (the "Services", which is an app ), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
 
 This privacy notice applies to all information collected through our Services (which, as described above, includes our website and app ), as well as, any related services, sales, marketing or events.
 
@@ -58,10 +58,6 @@ The personal information that we collect depends on the context of your interact
 Social Media Login Data. We may provide you with the option to register with us using your existing social media account details, like your Facebook, Twitter or other social media account. If you choose to register in this way, we will collect the Information described in the section called "HOW DO WE HANDLE YOUR SOCIAL LOGINS" below.
 
 All personal information that you provide to us must be true, complete and accurate, and you must notify us of any changes to such personal information.
-
-We automatically collect certain information when you visit, use or navigate the app/website . This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our and other technical information. This information is primarily needed to maintain the security and operation of our app/website , and for our internal analytics and reporting purposes.
-
-Like many businesses, we also collect information through cookies and similar technologies.
 
 ### 2. WILL YOUR INFORMATION BE SHARED WITH ANYONE?
 
