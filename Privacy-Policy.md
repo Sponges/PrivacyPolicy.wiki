@@ -110,10 +110,6 @@ We do not knowingly solicit data from or market to children under 18 years of ag
 
 In Short:  You may review, change, or terminate your account at any time.
  
-If you are a resident in the European Economic Area and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: http://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm.
-
-If you are a resident in Switzerland, the contact details for the data protection authorities are available here: https://www.edoeb.admin.ch/edoeb/en/home.html.
-
 Account Information
 
 If you would at any time like to review or change the information in your account or terminate your account, you can:
