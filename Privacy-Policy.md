@@ -1,7 +1,7 @@
 
 # Privacy Policy
 
-## Last updated 10/6/2020
+## Last updated 11/18/2020
 
 
 Thank you for choosing to be part of our community at Sponges Technologies LLC ("Company", "we", "us", "our"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at contact@sponges.app.
@@ -63,16 +63,15 @@ All personal information that you provide to us must be true, complete and accur
 
 In Short:  We only share information with your consent, to comply with laws, to provide you with services, to protect your rights, or to fulfill business obligations.
 
-We may process or share your data that we hold based on the following legal basis:
-More specifically, we may need to process your data or share your personal information in the following situations:
+We may need to process your data or share your personal information in the following situations:
 
-Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+1. Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
 
-Affiliates. We may share your information with our affiliates, in which case we will require those affiliates to honor this privacy notice. Affiliates include our parent company and any subsidiaries, joint venture partners or other companies that we control or that are under common control with us.
+2. Affiliates. We may share your information with our affiliates, in which case we will require those affiliates to honor this privacy notice. Affiliates include our parent company and any subsidiaries, joint venture partners or other companies that we control or that are under common control with us.
 
-Business Partners and Independent Contractors. We may share your information with our business partners and independent contractors to offer you certain products, services or promotions.
+3. Business Partners and Independent Contractors. We may share your information with our business partners and independent contractors to offer you certain products, services or promotions.
 
-Other Users. When you share personal information or otherwise interact with public areas of the app, such personal information may be viewed by all users and may be publicly made available outside in perpetuity. If you interact with other users of our and register for our through a social network (such as Facebook), your contacts on the social network will see your name, profile photo, and descriptions of your activity. Similarly, other users will be able to view descriptions of your activity, communicate with you within our , and view your profile.
+4. Other Users. When you share personal information or otherwise interact with public areas of the app, such personal information may be viewed by all users and may be publicly made available outside in perpetuity. If you interact with other users of our and register for our through a social network (such as Facebook), your contacts on the social network will see your name, profile photo, and descriptions of your activity. Similarly, other users will be able to view descriptions of your activity, communicate with you within our , and view your profile.
 
 ### 3. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
 
@@ -82,19 +81,15 @@ We may use cookies and similar tracking technologies (like web beacons and pixel
 
 ### 4. HOW DO WE HANDLE YOUR SOCIAL LOGINS?     
 
-In Short:  If you choose to register or log in to our services using a social media account, we may have access to certain information about you.
+In Short:  If you choose to register or log in to our service using a social media account, we may have access to certain information about you.
 
-Our offers you the ability to register and login using your third-party social media account details (like your Facebook or Twitter logins). Where you choose to do this, we will receive certain profile information about you from your social media provider. The profile Information we receive may vary depending on the social media provider concerned, but will often include your name, email address, friends list, profile picture as well as other information you choose to make public on such social media platform.
+We may give you the ability to register and login using your third-party social media account details (like your Facebook or Twitter logins). Where you choose to do this, we will receive certain profile information about you from your social media provider. The profile Information we receive may vary depending on the social media provider concerned, but will often include your name, email address, friends list, profile picture as well as other information you choose to make public on such social media platform.
 
 We will use the information we receive only for the purposes that are described in this privacy notice or that are otherwise made clear to you on the relevant . Please note that we do not control, and are not responsible for, other uses of your personal information by your third-party social media provider. We recommend that you review their privacy notice to understand how they collect, use and share your personal information, and how you can set your privacy preferences on their sites and apps.
 
 ### 5. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?     
 
-In Short:  We may transfer, store, and process your information in countries other than your own.
-
-Our servers are located in the U.S. If you are accessing our from outside, please be aware that your information may be transferred to, stored, and processed by us in our facilities and by those third parties with whom we may share your personal information (see "WILL YOUR INFORMATION BE SHARED WITH ANYONE?" above), in and other countries.
-
-If you are a resident in the European Economic Area, then these countries may not necessarily have data protection laws or other similar laws as comprehensive as those in your country. We will however take all necessary measures to protect your personal information in accordance with this privacy notice and applicable law.
+We do not transfer, store, and process your information in countries other than the United State Of America. All data is save with Amazon Web Services.
 
 ### 6. HOW LONG DO WE KEEP YOUR INFORMATION?
 
@@ -106,9 +101,9 @@ When we have no ongoing legitimate business need to process your personal inform
 
 ### 7. DO WE COLLECT INFORMATION FROM MINORS?
 
-In Short:  We do not knowingly collect data from or market to children under 18 years of age.
+In Short:  We do not knowingly collect data from or market to children under 16 years of age.
 
-We do not knowingly solicit data from or market to children under 18 years of age. By using the , you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the . If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at contact@sponges.app.
+Our services are not intended for—and we do not direct them to—anyone under 16 years of age. We do not knowingly solicit data from or market to children under 16 years of age. In addition, we may limit how we collect, use, and store some of the information for users between 16 and 18 years old. In some cases, this means we will be unable to provide certain functionality to these users. If we learn that personal information from users less than 16 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 16 years of age, please contact us at contact@sponges.app.
 
 ### 8. WHAT ARE YOUR PRIVACY RIGHTS?
 
