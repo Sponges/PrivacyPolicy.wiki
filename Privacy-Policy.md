@@ -6,9 +6,9 @@
 
 Thank you for choosing to be part of our community at Sponges Technologies LLC ("Company", "we", "us", "our"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at contact@sponges.app.
 
-When you and more generally, use any of our services (the "Services", which is an app ), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
+When you and more generally, use our service (the "Service", which is an app ), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately.
 
-This privacy notice applies to all information collected through our Services (which, as described above, includes our app ), as well as, any related services, sales, marketing or events.
+This privacy notice applies to all information collected through our Service (which, as described above, includes our app ), as well as, any related services, sales, marketing or events.
 
 Please read this privacy notice carefully as it will help you understand what we do with the information that we collect.
 
@@ -67,7 +67,7 @@ We may process or share your data that we hold based on the following legal basi
 More specifically, we may need to process your data or share your personal information in the following situations:
 Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
 Affiliates. We may share your information with our affiliates, in which case we will require those affiliates to honor this privacy notice. Affiliates include our parent company and any subsidiaries, joint venture partners or other companies that we control or that are under common control with us.
-Business Partners. We may share your information with our business partners to offer you certain products, services or promotions.
+Business Partners and Independent Contractors. We may share your information with our business partners and independent contractors to offer you certain products, services or promotions.
 Other Users. When you share personal information or otherwise interact with public areas of the app, such personal information may be viewed by all users and may be publicly made available outside in perpetuity. If you interact with other users of our and register for our through a social network (such as Facebook), your contacts on the social network will see your name, profile photo, and descriptions of your activity. Similarly, other users will be able to view descriptions of your activity, communicate with you within our , and view your profile.
 
 ### 3. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
